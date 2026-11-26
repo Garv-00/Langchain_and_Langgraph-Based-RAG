@@ -449,8 +449,8 @@ def run_universal_ingestion(base_dir: str, explicit_source_type: str = None, wip
 
 if __name__ == "__main__":
     # Usage:
-    #   python -m src.ingestion.processor DATA --wipe
-    #   python -m src.ingestion.processor DATA/true_data true
+    #   python -m src.ingestion.processor data --wipe
+    #   python -m src.ingestion.processor data/true true
 
     # Configure logfire only when running this file directly, not on import
     logfire.configure(service_name="enterprise-ingestion-service")
