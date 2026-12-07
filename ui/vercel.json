@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/",
+      "destination": "http://32.237.105.88:8000/"
+    },
+    {
+      "source": "/api/:path*",
+      "destination": "http://32.237.105.88:8000/:path*"
+    }
+  ]
+}

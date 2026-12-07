@@ -32,6 +32,12 @@ class Settings:
     GROQ_SLUG_3 = os.getenv("GROQ_SLUG_3")
     GROQ_SLUG_4 = os.getenv("GROQ_SLUG_4")
 
+    # --- Cloudflare AI Gateway ---
+    USE_CLOUDFLARE = os.getenv("USE_CLOUDFLARE", "false").lower() == "true"
+    CF_ACCOUNT_ID = os.getenv("CF_ACCOUNT_ID")
+    CF_GATEWAY_ID = os.getenv("CF_GATEWAY_ID")
+    CF_API_TOKEN = os.getenv("CF_API_TOKEN")
+
     # --- Tracing (LangSmith) ---
     LANGSMITH_API_KEY = os.getenv("LANGSMITH_API_KEY")
     LANGCHAIN_API_KEY = os.getenv("LANGCHAIN_API_KEY")

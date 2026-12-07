@@ -33,3 +33,10 @@ processed_data/
 # IDE
 .vscode/
 .idea/
+
+# SSH / TLS private keys — NEVER commit these
+*.pem
+*.key
+
+# Vercel
+.vercel/
